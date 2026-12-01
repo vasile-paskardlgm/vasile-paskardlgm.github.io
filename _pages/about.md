@@ -51,7 +51,8 @@ Jian Yang, Xukun Wang, **Guoming Li**, Wentao Wang, Qihang Fang, Ruihong Yuan, T
 
 # Experience(s)
 
-* **Research Collaboration**, HKUST-GZ & Tencent, 2025 - present  
+* **Research Collaboration**, PolyU & Tencent, 2026 - Present  
+* **Research Collaboration**, HKUST-GZ & Tencent, 2025 - 2026  
 * **Research Collaboration**, SF Technology, 2025 - 2026  
 * **Visiting Research Assistant**, Hong Kong Baptist University, 2024 - 2025  
 * **Research Collaboration**, Florida International University, 2022 - 2024  
