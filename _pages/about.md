@@ -15,6 +15,9 @@ redirect_from:
 
 # Academic Outcome(s)
 
+- `AAAI'27`&emsp; RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation <br> 
+**Guoming Li**, Jian Yang, Junwei Pan, Shangyu Zhang, Yi Yang, Chao Zhou, Shudong Huang, Haijie Gu, Yifei Zhang, Menglin Yang <br>
+*The 41st Annual AAAI Conference on Artificial Intelligence*
 - `UAI'26`&emsp; Remedying Coarsening-Based GNN Training under Heterophily via Adaptive Complementary Enhancement [[paper]](https://proceedings.mlr.press/v337/li26j.html) [[code]](https://github.com/vasile-paskardlgm/ACE) <br> 
 **Guoming Li**, Jian Yang, Xukun Wang, Zixiao Wang, Shangsong Liang, Yifan Chen <br>
 *The 42nd Conference on Uncertainty in Artificial Intelligence*
@@ -38,8 +41,6 @@ Zixiao Wang, Duzhen Zhang, Juntian Zhang, Yuhan Liu, **Guoming Li**, Haolun Wu, 
 *The 64th Annual Meeting of the Association for Computational Linguistics*
 - `Under Review`&emsp; A practical solution for industrial time-series processing. <br> 
 Tianyi Qu, Hui Xu, Yeyu Qing, **Guoming Li**, Jian Jin, Huan Chen, Xiang Song, Yun Yang, Yifan Chen <br>
-- `Under Review`&emsp; Scaling recommendation models theoretically. <br> 
-**Guoming Li**, Jian Yang, Junwei Pan, Shangyu Zhang, Yi Yang, Chao Zhou, Shudong Huang, Haijie Gu, Yifei Zhang, Menglin Yang <br>
 - `Under Review`&emsp; On efficient audio-driven facial animation. <br> 
 Jian Yang, **Guoming Li**, Hairong Shi, Chenyue Liang, Jintao Chen, Chengyu Bai, Jian Liang, Bin Liang, Zhaoxin Fan <br>
 - `Under Review`&emsp; Lipschitz-Driven Noise Robustness in VQ-AE for High-Frequency Texture Repair in ID-Specific Talking Heads <br>
