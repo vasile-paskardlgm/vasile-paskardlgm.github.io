@@ -15,6 +15,9 @@ redirect_from:
 
 # Academic Outcome(s)
 
+- `ICLR'27`&emsp; Making Depth Matter: Complementary Representation Learning for Deep Recommender Systems <br> 
+**Guoming Li**, Junwei Pan, Jin Chen, Wentao Ning, Shangyu Zhang, Chao Zhou, Chengguo Yin, Haijie Gu, Jie Jiang, Menglin Yang <br>
+*The Fifteenth International Conference on Learning Representations*
 - `AAAI'27`&emsp; RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation <br> 
 **Guoming Li**, Jian Yang, Junwei Pan, Shangyu Zhang, Yi Yang, Chao Zhou, Shudong Huang, Haijie Gu, Yifei Zhang, Menglin Yang <br>
 *The 41st Annual AAAI Conference on Artificial Intelligence*
