@@ -64,7 +64,10 @@ Jian Yang, Xukun Wang, **Guoming Li**, Wentao Wang, Qihang Fang, Ruihong Yuan, T
 
 # Academic Service(s)
 
-* Conference Reviewer: ADMA 2026; AAAI 2027; NeurIPS 2026; ICLR 2026; WWW 2025; ICASSP 2023/2024/2025/2026; KDD 2025; CIKM 2024; ICDM 2024; etc.
+* Conference Reviewer:
+  * UAI 2027; ADMA 2026; AAAI 2027; ICML 2026; ICLR 2026/2027;
+  * WWW 2025; ICASSP 2023/2024/2025/2026; KDD 2025;
+  * CIKM 2024; ICDM 2024; ...
 * Journal Reviewer: N/A
 
 
